@@ -1,0 +1,1 @@
+The only requirement is that the client has Python installed and the server has Netcat and is able to accept inbound connections.
