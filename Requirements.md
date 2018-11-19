@@ -1,1 +1,10 @@
-The only requirement is that the client has Python installed and the server has Netcat and is able to accept inbound connections.
+## Client requirements
+ * Windows or Unix-like OS (Linux, FreeBSD, macOS etc.)
+ * Python
+ * Able to make outbound connections
+
+## Server requirements
+ * Unix-like OS (Linux, FreeBSD, macOS etc.)
+ * Python
+ * Netcat
+ * Able to accept inbound connections
